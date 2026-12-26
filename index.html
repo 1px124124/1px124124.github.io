@@ -3,24 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pengxin Yang</title>
-<meta name="description" content="Pengxin Yang — undergraduate in Mathematics and Applied Mathematics at Hebei University.">
+<title>Pengxin Yang — Data Analysis &amp; Machine Learning</title>
+<meta name="description" content="Pengxin Yang — B.Sc. in Mathematics and Applied Mathematics, Hebei University. Data analysis, statistical modelling and machine learning.">
 <link rel="icon" href="https://github.com/1px124124.png?size=64">
 <style>
   :root {
     --ink: #1c1c1e;
+    --body: #33363b;
     --muted: #6b6f76;
     --line: #e6e4e0;
     --accent: #1a5f9e;
     --accent-soft: #eef3f9;
     --bg: #fdfcfb;
     --card: #ffffff;
-    --maxw: 880px;
+    --maxw: 900px;
   }
 
   @media (prefers-color-scheme: dark) {
     :root {
       --ink: #ececea;
+      --body: #c9cacd;
       --muted: #9b9ea4;
       --line: #2c2d30;
       --accent: #6ba9de;
@@ -37,17 +39,19 @@
   body {
     margin: 0;
     background: var(--bg);
-    color: var(--ink);
+    color: var(--body);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter",
                  "Helvetica Neue", Arial, sans-serif;
     font-size: 16px;
-    line-height: 1.75;
+    line-height: 1.72;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
 
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  strong, b { color: var(--ink); font-weight: 600; }
 
   /* ---------- Top navigation ---------- */
   .topbar {
@@ -56,7 +60,7 @@
     z-index: 20;
     backdrop-filter: saturate(180%) blur(12px);
     -webkit-backdrop-filter: saturate(180%) blur(12px);
-    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    background: color-mix(in srgb, var(--bg) 84%, transparent);
     border-bottom: 1px solid var(--line);
   }
 
@@ -74,11 +78,10 @@
   .brand {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 17px;
-    letter-spacing: .01em;
     color: var(--ink);
   }
 
-  .nav { display: flex; gap: 22px; font-size: 14px; }
+  .nav { display: flex; gap: 20px; font-size: 13.5px; }
   .nav a { color: var(--muted); }
   .nav a:hover { color: var(--ink); text-decoration: none; }
 
@@ -86,7 +89,7 @@
   main {
     max-width: var(--maxw);
     margin: 0 auto;
-    padding: 56px 24px 80px;
+    padding: 54px 24px 80px;
   }
 
   /* ---------- Hero ---------- */
@@ -94,13 +97,12 @@
     display: flex;
     gap: 32px;
     align-items: flex-start;
-    padding-bottom: 40px;
-    border-bottom: 1px solid var(--line);
+    padding-bottom: 34px;
   }
 
   .avatar {
-    width: 156px;
-    height: 156px;
+    width: 148px;
+    height: 148px;
     border-radius: 50%;
     object-fit: cover;
     flex: 0 0 auto;
@@ -110,32 +112,40 @@
 
   h1 {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 34px;
-    line-height: 1.25;
-    margin: 0 0 6px;
+    font-size: 33px;
+    line-height: 1.2;
+    margin: 0 0 4px;
     font-weight: 600;
+    color: var(--ink);
     letter-spacing: -.01em;
+  }
+
+  .tagline {
+    font-size: 15px;
+    color: var(--accent);
+    letter-spacing: .02em;
+    margin-bottom: 12px;
   }
 
   .meta {
     list-style: none;
-    margin: 14px 0 0;
+    margin: 0;
     padding: 0;
-    font-size: 15px;
+    font-size: 14.5px;
     color: var(--muted);
   }
   .meta li { display: flex; align-items: baseline; gap: 9px; }
-  .meta li + li { margin-top: 2px; }
-  .meta svg { flex: 0 0 auto; width: 15px; height: 15px; opacity: .6; transform: translateY(2px); }
+  .meta li + li { margin-top: 1px; }
+  .meta svg { flex: 0 0 auto; width: 14px; height: 14px; opacity: .55; transform: translateY(2px); }
 
-  .hero-links { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .hero-links { margin-top: 16px; display: flex; gap: 9px; flex-wrap: wrap; }
 
   .btn {
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    font-size: 14px;
-    padding: 6px 13px;
+    font-size: 13.5px;
+    padding: 5px 12px;
     border: 1px solid var(--line);
     border-radius: 999px;
     color: var(--ink);
@@ -143,10 +153,47 @@
     transition: border-color .16s, transform .16s;
   }
   .btn:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
-  .btn svg { width: 15px; height: 15px; }
+  .btn svg { width: 14px; height: 14px; }
+
+  /* ---------- Stat strip ---------- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 30px 0 8px;
+  }
+
+  .stat {
+    background: var(--card);
+    padding: 16px 14px;
+    text-align: center;
+  }
+
+  .stat b {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 600;
+    color: var(--accent);
+    line-height: 1.2;
+    letter-spacing: -.01em;
+  }
+
+  .stat span {
+    display: block;
+    font-size: 11.5px;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 5px;
+  }
 
   /* ---------- Sections ---------- */
-  section { padding-top: 46px; }
+  section { padding-top: 44px; }
 
   h2 {
     font-size: 12px;
@@ -159,141 +206,197 @@
     border-bottom: 1px solid var(--line);
   }
 
-  section p { margin: 0 0 14px; }
-  section p:last-child { margin-bottom: 0; }
+  section > p { margin: 0 0 14px; }
+  section > p:last-child { margin-bottom: 0; }
 
-  .lead { font-size: 16.5px; }
+  .lead { font-size: 16.5px; color: var(--body); }
 
-  /* ---------- News ---------- */
-  .news { list-style: none; margin: 0; padding: 0; }
-
-  .news li {
-    display: grid;
-    grid-template-columns: 92px 1fr;
-    gap: 20px;
-    padding: 9px 0;
-    font-size: 15px;
+  /* ---------- Timeline items ---------- */
+  .item {
+    position: relative;
+    padding: 0 0 26px 20px;
+    border-left: 1px solid var(--line);
   }
-  .news li + li { border-top: 1px dashed var(--line); }
+  .item:last-child { padding-bottom: 0; border-left-color: transparent; }
 
-  .date {
-    color: var(--muted);
-    font-variant-numeric: tabular-nums;
-    font-size: 14px;
-    padding-top: 1px;
+  .item::before {
+    content: "";
+    position: absolute;
+    left: -4.5px;
+    top: 9px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px var(--bg);
   }
 
-  /* ---------- Education ---------- */
-  .entry {
+  .item-head {
     display: grid;
     grid-template-columns: 1fr auto;
-    gap: 4px 20px;
-    padding: 0 0 18px;
+    gap: 2px 18px;
+    align-items: baseline;
+    margin-bottom: 6px;
   }
-  .entry:last-child { padding-bottom: 0; }
 
-  .entry .title { font-weight: 600; font-size: 16px; }
-  .entry .sub { color: var(--muted); font-size: 14.5px; }
-  .entry .period {
-    color: var(--muted);
+  .item-title {
+    font-size: 16.5px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .item-sub {
     font-size: 14px;
+    color: var(--muted);
+  }
+
+  .item-period {
+    font-size: 13.5px;
+    color: var(--muted);
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
-    padding-top: 2px;
   }
 
-  /* ---------- Chips ---------- */
-  .group { margin-bottom: 18px; }
-  .group:last-child { margin-bottom: 0; }
-
-  .group-label {
-    font-size: 13.5px;
-    color: var(--muted);
-    margin-bottom: 9px;
-  }
-
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-
-  .chips span {
-    font-size: 13.5px;
-    padding: 4px 11px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--card);
-    color: var(--ink);
-    white-space: nowrap;
-  }
-
-  /* ---------- Projects ---------- */
-  .cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 14px;
-  }
-
-  .card {
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 16px 18px;
-    background: var(--card);
-    transition: border-color .16s, transform .16s;
-  }
-  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
-
-  .card h3 {
-    font-size: 15.5px;
-    margin: 0 0 6px;
-    font-weight: 600;
-  }
-  .card h3 a { color: var(--ink); }
-  .card p { font-size: 14px; color: var(--muted); margin: 0; }
-
-  .tag {
-    display: inline-block;
-    font-size: 11.5px;
-    letter-spacing: .06em;
-    text-transform: uppercase;
+  .item-role {
+    font-size: 13px;
     color: var(--accent);
-    background: var(--accent-soft);
-    padding: 2px 8px;
-    border-radius: 4px;
+    letter-spacing: .02em;
     margin-bottom: 8px;
   }
 
-  /* ---------- Contact ---------- */
-  .contact-list { list-style: none; margin: 0; padding: 0; font-size: 15px; }
-  .contact-list li { display: flex; align-items: baseline; gap: 10px; padding: 5px 0; }
-  .contact-list svg { width: 15px; height: 15px; opacity: .6; flex: 0 0 auto; transform: translateY(2px); }
-  .contact-list .k { color: var(--muted); min-width: 72px; }
+  .item p { margin: 0 0 9px; font-size: 15px; }
+  .item p:last-child { margin-bottom: 0; }
+
+  /* ---------- Bullets ---------- */
+  .bullets {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+    font-size: 15px;
+  }
+
+  .bullets li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 7px;
+  }
+  .bullets li:last-child { margin-bottom: 0; }
+
+  .bullets li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 10px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: .55;
+  }
+
+  /* ---------- Tags ---------- */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 11px;
+  }
+
+  .tags span {
+    font-size: 12px;
+    padding: 2px 9px;
+    border-radius: 4px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    letter-spacing: .01em;
+    white-space: nowrap;
+  }
+
+  /* ---------- Skills ---------- */
+  .skill-row {
+    display: grid;
+    grid-template-columns: 148px 1fr;
+    gap: 14px;
+    padding: 9px 0;
+    border-top: 1px dashed var(--line);
+    align-items: baseline;
+  }
+  .skill-row:first-child { border-top: none; padding-top: 0; }
+
+  .skill-key {
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+
+  .skill-val {
+    font-size: 14.5px;
+    color: var(--body);
+  }
+
+  /* ---------- Coursework ---------- */
+  .courses {
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.9;
+    margin-top: 12px;
+  }
+
+  /* ---------- Achievements ---------- */
+  .awards { list-style: none; margin: 0; padding: 0; }
+
+  .awards li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 9px 0;
+    border-top: 1px dashed var(--line);
+    font-size: 15px;
+  }
+  .awards li:first-child { border-top: none; padding-top: 0; }
+
+  .awards .lvl {
+    font-size: 12.5px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 1px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    align-self: center;
+  }
 
   /* ---------- Footer ---------- */
   footer {
     border-top: 1px solid var(--line);
     padding: 26px 24px 40px;
     text-align: center;
-    font-size: 13px;
+    font-size: 12.5px;
     color: var(--muted);
   }
 
   /* ---------- Responsive ---------- */
-  @media (max-width: 720px) {
+  @media (max-width: 760px) {
     .topbar-inner { padding: 0 18px; }
-    .nav { gap: 14px; font-size: 13px; }
+    .nav { gap: 13px; font-size: 12.5px; }
     main { padding: 34px 18px 60px; }
-    .hero { flex-direction: column; gap: 20px; align-items: center; text-align: center; }
-    .avatar { width: 118px; height: 118px; }
-    h1 { font-size: 27px; }
-    .meta { display: inline-block; text-align: left; margin-top: 12px; }
+    .hero { flex-direction: column; align-items: center; text-align: center; gap: 18px; }
+    .avatar { width: 112px; height: 112px; }
+    h1 { font-size: 26px; }
+    .meta { display: inline-block; text-align: left; }
     .hero-links { justify-content: center; }
-    section { padding-top: 36px; }
-    .news li { grid-template-columns: 1fr; gap: 2px; }
-    .entry { grid-template-columns: 1fr; }
-    .entry .period { padding-top: 0; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .item-head { grid-template-columns: 1fr; }
+    .item-period { padding-top: 0; }
+    .skill-row { grid-template-columns: 1fr; gap: 2px; }
+    section { padding-top: 34px; }
   }
 
   @media print {
     .topbar, footer { display: none; }
-    body { background: #fff; color: #000; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    main { padding: 0; max-width: none; }
+    section { padding-top: 18px; break-inside: avoid; }
+    .item { break-inside: avoid; }
   }
 </style>
 </head>
@@ -304,10 +407,11 @@
     <div class="brand">Pengxin Yang</div>
     <nav class="nav">
       <a href="#about">About</a>
-      <a href="#news">News</a>
       <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#honors">Honors</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -321,11 +425,12 @@
 
     <div>
       <h1>Pengxin Yang</h1>
+      <div class="tagline">Data Analysis · Statistical Modelling · Machine Learning</div>
 
       <ul class="meta">
         <li>
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5 1 5v1.2h14V5L8 1.5Zm-4.6 5.4v5H2.2v-5h1.2Zm3.2 0v5H5.4v-5h1.2Zm3.2 0v5H8.6v-5h1.2Zm3.2 0v5h-1.2v-5h1.2ZM1 13.4v1.1h14v-1.1H1Z"/></svg>
-          Undergraduate, Mathematics and Applied Mathematics
+          B.Sc. in Mathematics and Applied Mathematics
         </li>
         <li>
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1 1.2 4.4v7.2L8 15l6.8-3.4V4.4L8 1Zm0 1.3 5.4 2.7L8 7.7 2.6 5 8 2.3ZM2.4 6.1l5 2.5v4.9l-5-2.5V6.1Zm6.2 7.4V8.6l5-2.5v4.9l-5 2.5Z"/></svg>
@@ -354,116 +459,257 @@
     </div>
   </div>
 
+  <!-- ===== Stat strip ===== -->
+  <div class="stats">
+    <div class="stat"><b>0.82</b><span>Model AUC</span></div>
+    <div class="stat"><b>2,000+</b><span>Survey Responses</span></div>
+    <div class="stat"><b>+8%</b><span>Lead Conversion</span></div>
+    <div class="stat"><b>National 2nd</b><span>CUMCM</span></div>
+  </div>
+
   <!-- ===== About ===== -->
   <section id="about">
     <h2>About</h2>
     <p class="lead">
-      I am an undergraduate student in Mathematics and Applied Mathematics at Hebei University. My mathematical training taught me to derive and to model, but what keeps me curious is computer systems: how a program travels from bytes in memory through operating-system scheduling and network transmission to a single line of output on screen, and why every layer behaves the way it does.
+      I hold a B.Sc. in Mathematics and Applied Mathematics from Hebei University, with a focus on data analysis and machine learning. My work sits between statistics and engineering: framing a business question as a measurable model, carrying it through feature engineering and validation, and then giving an honest reading of what the numbers actually support.
     </p>
     <p>
-      At present my effort goes mainly into the core courses of computer science — data structures, computer organization, operating systems and computer networks. In parallel I am building a systematic foundation in artificial intelligence and machine learning, with the aim of using mathematical tools on real problems rather than stopping at derivations.
+      I have built end-to-end models on large-scale consumer data — a coupon-redemption predictor reaching 0.82 AUC, and an A/B test analysis that settled a live marketing decision with a two-proportion Z-test. In an internship at a data-intelligence company I worked on user segmentation, merchant satisfaction surveys and automated SQL reporting. I am comfortable moving from raw logs to a conclusion a business team can act on.
     </p>
-  </section>
-
-  <!-- ===== News ===== -->
-  <section id="news">
-    <h2>What's New</h2>
-    <ul class="news">
-      <li>
-        <span class="date">2026.12</span>
-        <span>Personal homepage is online; I will keep study notes and code here.</span>
-      </li>
-      <li>
-        <span class="date">2026</span>
-        <span>Preparing for the graduate entrance examination while building foundations in AI.</span>
-      </li>
-    </ul>
   </section>
 
   <!-- ===== Education ===== -->
   <section id="education">
     <h2>Education</h2>
-    <div class="entry">
-      <div>
-        <div class="title">Hebei University</div>
-        <div class="sub">B.Sc. in Mathematics and Applied Mathematics</div>
+
+    <div class="item">
+      <div class="item-head">
+        <div>
+          <div class="item-title">Hebei University</div>
+          <div class="item-sub">B.Sc. in Mathematics and Applied Mathematics</div>
+        </div>
+        <div class="item-period">Sep 2022 – Jun 2026</div>
       </div>
-      <div class="period">2022.09 – 2026.06</div>
+
+      <p>
+        <strong>GPA 3.6 / 5.0</strong> · Top 15% of the major
+      </p>
+
+      <div class="courses">
+        <strong>Relevant coursework:</strong> Mathematical Analysis, Advanced Algebra, Probability Theory and Mathematical Statistics, Data Structures and Algorithms, Linux Operating Systems, Mathematical Modelling, Programming Fundamentals, MATLAB Programming, Financial Mathematics, Numerical Analysis, Discrete Mathematics, Operations Research, Python Programming, Ordinary Differential Equations, Mathematical Foundations of Artificial Intelligence.
+      </div>
     </div>
   </section>
 
-  <!-- ===== Research Interests ===== -->
-  <section id="interests">
-    <h2>Research Interests</h2>
-    <p>
-      Artificial intelligence and machine learning. At this stage the focus is on fundamentals — linear algebra, probability and statistics, and optimization — combined with hands-on implementation, so that mainstream models are properly understood before settling on a direction.
-    </p>
-  </section>
+  <!-- ===== Experience ===== -->
+  <section id="experience">
+    <h2>Experience</h2>
 
-  <!-- ===== Skills ===== -->
-  <section id="skills">
-    <h2>Skills &amp; Coursework</h2>
-
-    <div class="group">
-      <div class="group-label">Programming</div>
-      <div class="chips">
-        <span>C</span>
-        <span>Python</span>
-        <span>Markdown</span>
-        <span>Git (basic)</span>
+    <div class="item">
+      <div class="item-head">
+        <div>
+          <div class="item-title">Guangdong Teddy Intelligent Technology Co., Ltd.</div>
+          <div class="item-sub">Data Analysis Intern</div>
+        </div>
+        <div class="item-period">Jun 2025 – Jul 2025</div>
       </div>
-    </div>
 
-    <div class="group">
-      <div class="group-label">Core Computer Science Courses</div>
-      <div class="chips">
-        <span>Data Structures</span>
-        <span>Computer Organization</span>
-        <span>Operating Systems</span>
-        <span>Computer Networks</span>
-      </div>
-    </div>
+      <p>
+        Supported user and merchant data mining for the local-life services domain — market insight, user profiling and merchant needs analysis.
+      </p>
 
-    <div class="group">
-      <div class="group-label">Mathematics</div>
-      <div class="chips">
-        <span>Mathematical Analysis</span>
-        <span>Advanced Algebra</span>
-        <span>Probability &amp; Statistics</span>
-        <span>Numerical Analysis</span>
+      <ul class="bullets">
+        <li>
+          <b>User segmentation.</b> Cleaned and integrated behavioural, transactional and survey data; applied factor analysis in SPSS to extract core traits, producing three segments — price-sensitive, quality-experience and convenience-first.
+        </li>
+        <li>
+          <b>Merchant satisfaction study.</b> Designed a 30-plus-item questionnaire covering traffic acquisition, platform service and competitive pressure; collected over 2,000 valid responses, computed NPS, and ran sentiment mining on open-ended feedback with SnowNLP to isolate “difficulty in acquiring traffic” as the dominant pain point.
+        </li>
+        <li>
+          <b>Automated operations reporting.</b> Wrote SQL extraction scripts that pulled eight core metrics — GMV, conversion rate and others — on a daily schedule, and added year-over-year and month-over-month anomaly alerts so the operations team could locate underperforming merchants quickly.
+        </li>
+        <li>
+          <b>Impact.</b> The segmentation model was adopted for ad targeting, lifting lead conversion by 8%; the analysis led product to launch a merchant traffic-support zone, raising participating merchants’ exposure by 40% the following month; issue response time improved by 30%.
+        </li>
+      </ul>
+
+      <div class="tags">
+        <span>SQL</span><span>SPSS</span><span>Factor Analysis</span><span>NPS</span><span>SnowNLP</span><span>User Profiling</span>
       </div>
     </div>
   </section>
 
   <!-- ===== Projects ===== -->
   <section id="projects">
-    <h2>Projects</h2>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">Website</span>
-        <h3><a href="https://github.com/1px124124/1px124124.github.io" target="_blank" rel="noopener">Personal Homepage</a></h3>
-        <p>This site. Single-file HTML and CSS, hosted on GitHub Pages.</p>
+    <h2>Selected Projects</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <div>
+          <div class="item-title">O2O Coupon Redemption Prediction</div>
+          <div class="item-sub">Independent project · large-scale consumer transaction data</div>
+        </div>
+        <div class="item-period">Jun 2024 – Aug 2024</div>
       </div>
-      <div class="card">
-        <span class="tag">Notes</span>
-        <h3><a href="https://github.com/1px124124" target="_blank" rel="noopener">Course Notes &amp; Code</a></h3>
-        <p>Notes from data structures, operating-systems labs and C exercises, updated continuously.</p>
+
+      <p>
+        Built a model to predict whether a user would redeem a coupon within 15 days, so that marketing budget could be aimed at users likely to convert instead of being spread evenly.
+      </p>
+
+      <ul class="bullets">
+        <li>
+          <b>Framing.</b> Turned the business question into a binary probability prediction task on first-half 2016 online and offline transaction data, with mean AUC as the evaluation metric.
+        </li>
+        <li>
+          <b>Feature engineering.</b> Exploratory analysis showed distance and store density to be the strongest drivers of redemption, and revealed a distribution shift in discount-threshold coupons between training and test sets, which informed a resampling strategy. Built time-window features for user price sensitivity, merchant popularity trend and post-claim redemption rate — the last proving highly predictive of the label.
+        </li>
+        <li>
+          <b>Modelling.</b> Trained LightGBM, exploiting its histogram-based splits to keep memory use manageable on large sparse data.
+        </li>
+        <li>
+          <b>Result.</b> Model AUC reached 0.82. Compared with the existing random-targeting policy, the projected saving is over 30% of wasted marketing spend at an unchanged redemption baseline. Delivered a probability-scored user list enabling differentiated outreach to high- and low-potential users.
+        </li>
+      </ul>
+
+      <div class="tags">
+        <span>LightGBM</span><span>Feature Engineering</span><span>EDA</span><span>AUC</span><span>Python</span>
       </div>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div>
+          <div class="item-title">Ad Click-Through Rate Analysis and Strategy Selection</div>
+          <div class="item-sub">Independent project · A/B testing on campaign click logs</div>
+        </div>
+        <div class="item-period">Mar 2025 – Apr 2025</div>
+      </div>
+
+      <p>
+        Several campaign strategies had underperformed during a large promotion period. The task was to determine, with statistical rigour, which strategy deserved a full rollout.
+      </p>
+
+      <ul class="bullets">
+        <li>
+          <b>Data preparation.</b> Used Pandas to clean and parse raw click logs into structured DataFrames, handling outliers and deprecated fields.
+        </li>
+        <li>
+          <b>Testing.</b> Split users into control and treatment groups, computed click-through rates per strategy, and ran a two-proportion Z-test in SciPy — stating the null hypothesis, computing the Z statistic and p-value, and ruling out random fluctuation as the explanation for the observed gap.
+        </li>
+        <li>
+          <b>Result.</b> Strategy 2 showed a significant positive lift (Z = −59.44, p ≈ 0); the null hypothesis was rejected at the 95% confidence level. Recommended full rollout of Strategy 2 and retirement of Strategy 1, with an expected gain of about 1.5 percentage points in overall CTR. Delivered a reusable Python script that automates the evaluation for future tests.
+        </li>
+      </ul>
+
+      <div class="tags">
+        <span>A/B Testing</span><span>Hypothesis Testing</span><span>Z-Test</span><span>Pandas</span><span>SciPy</span><span>Matplotlib</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill-row">
+      <div class="skill-key">Languages</div>
+      <div class="skill-val">Python, MATLAB, C, SQL, R</div>
+    </div>
+
+    <div class="skill-row">
+      <div class="skill-key">Data Science</div>
+      <div class="skill-val">Pandas, NumPy, SciPy, scikit-learn, LightGBM, XGBoost, PyTorch</div>
+    </div>
+
+    <div class="skill-row">
+      <div class="skill-key">Statistics</div>
+      <div class="skill-val">Hypothesis testing (Z-test), A/B testing, factor analysis, regression modelling, sampling</div>
+    </div>
+
+    <div class="skill-row">
+      <div class="skill-key">Visualization</div>
+      <div class="skill-val">Matplotlib, Power BI, Tableau</div>
+    </div>
+
+    <div class="skill-row">
+      <div class="skill-key">Engineering</div>
+      <div class="skill-val">Data structures and algorithms, Linux, model training and deployment</div>
+    </div>
+
+    <div class="skill-row">
+      <div class="skill-key">Languages (natural)</div>
+      <div class="skill-val">Chinese (native), English (CET-4, CET-6)</div>
+    </div>
+  </section>
+
+  <!-- ===== Honors ===== -->
+  <section id="honors">
+    <h2>Honors &amp; Certificates</h2>
+
+    <ul class="awards">
+      <li>
+        <span>China Undergraduate Mathematical Contest in Modeling (CUMCM)</span>
+        <span class="lvl">National 2nd Prize</span>
+      </li>
+      <li>
+        <span>Chinese Mathematics Competitions (CMC)</span>
+        <span class="lvl">Provincial 2nd Prize</span>
+      </li>
+      <li>
+        <span>College English Test — CET-4 and CET-6</span>
+        <span class="lvl">Certified</span>
+      </li>
+      <li>
+        <span>Senior High School Mathematics Teacher Qualification</span>
+        <span class="lvl">Certificate</span>
+      </li>
+      <li>
+        <span>Putonghua Proficiency Test</span>
+        <span class="lvl">Level 2A</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== Leadership ===== -->
+  <section id="leadership">
+    <h2>Leadership</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <div>
+          <div class="item-title">Mathematical Modeling Association, Hebei University</div>
+          <div class="item-sub">Head of the Data Science Department</div>
+        </div>
+        <div class="item-period">Jun 2023 – Jun 2024</div>
+      </div>
+
+      <ul class="bullets">
+        <li>
+          Ran the full training programme for modelling competitions — scoping requirements, coordinating instructors, scheduling rooms and sessions. Where the content load was heavy and the timeline tight, restructured the curriculum into smaller modules and reallocated session time, which improved completion and raised the share of members winning awards.
+        </li>
+        <li>
+          Organised the campus selection contest end to end, from information session and registration through screening to a post-contest share-out; invited alumni working in software development, key account management and risk control to give industry talks, connecting coursework to practice for more than 80 participants.
+        </li>
+        <li>
+          Set up a feedback loop with members to surface learning difficulties and adjust teaching content accordingly.
+        </li>
+      </ul>
     </div>
   </section>
 
   <!-- ===== Contact ===== -->
   <section id="contact">
     <h2>Contact</h2>
-    <ul class="contact-list">
+
+    <ul class="meta" style="font-size:15px">
       <li>
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.5 3h13A.5.5 0 0 1 15 3.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9A.5.5 0 0 1 1.5 3Zm1 1.6v7.4h11V4.6L8 8.2 2.5 4.6Z"/></svg>
-        <span class="k">Email</span>
+        <span style="min-width:64px;color:var(--muted)">Email</span>
         <a href="mailto:18681750160@163.com">18681750160@163.com</a>
       </li>
       <li>
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-        <span class="k">GitHub</span>
+        <span style="min-width:64px;color:var(--muted)">GitHub</span>
         <a href="https://github.com/1px124124" target="_blank" rel="noopener">@1px124124</a>
       </li>
     </ul>
