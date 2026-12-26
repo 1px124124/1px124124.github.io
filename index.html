@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pengxin Yang · 杨鹏鑫</title>
-<meta name="description" content="Pengxin Yang (杨鹏鑫) — undergraduate in Mathematics and Applied Mathematics at Hebei University.">
+<title>Pengxin Yang</title>
+<meta name="description" content="Pengxin Yang — undergraduate in Mathematics and Applied Mathematics at Hebei University.">
 <link rel="icon" href="https://github.com/1px124124.png?size=64">
 <style>
   :root {
@@ -38,8 +38,8 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-                 "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter",
+                 "Helvetica Neue", Arial, sans-serif;
     font-size: 16px;
     line-height: 1.75;
     -webkit-font-smoothing: antialiased;
@@ -49,7 +49,7 @@
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-  /* ---------- 顶部导航 ---------- */
+  /* ---------- Top navigation ---------- */
   .topbar {
     position: sticky;
     top: 0;
@@ -72,25 +72,24 @@
   }
 
   .brand {
-    font-family: Georgia, "Times New Roman", "Songti SC", serif;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 17px;
     letter-spacing: .01em;
     color: var(--ink);
   }
-  .brand span { color: var(--muted); font-size: 14px; margin-left: 8px; }
 
   .nav { display: flex; gap: 22px; font-size: 14px; }
   .nav a { color: var(--muted); }
   .nav a:hover { color: var(--ink); text-decoration: none; }
 
-  /* ---------- 主体 ---------- */
+  /* ---------- Main ---------- */
   main {
     max-width: var(--maxw);
     margin: 0 auto;
     padding: 56px 24px 80px;
   }
 
-  /* ---------- 头部 ---------- */
+  /* ---------- Hero ---------- */
   .hero {
     display: flex;
     gap: 32px;
@@ -110,20 +109,12 @@
   }
 
   h1 {
-    font-family: Georgia, "Times New Roman", "Songti SC", serif;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 34px;
     line-height: 1.25;
     margin: 0 0 6px;
     font-weight: 600;
     letter-spacing: -.01em;
-  }
-
-  h1 .cn {
-    font-size: 20px;
-    color: var(--muted);
-    font-weight: 400;
-    margin-left: 10px;
-    letter-spacing: .06em;
   }
 
   .meta {
@@ -154,7 +145,7 @@
   .btn:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
   .btn svg { width: 15px; height: 15px; }
 
-  /* ---------- 区块 ---------- */
+  /* ---------- Sections ---------- */
   section { padding-top: 46px; }
 
   h2 {
@@ -211,7 +202,7 @@
     padding-top: 2px;
   }
 
-  /* ---------- 标签 ---------- */
+  /* ---------- Chips ---------- */
   .group { margin-bottom: 18px; }
   .group:last-child { margin-bottom: 0; }
 
@@ -233,7 +224,7 @@
     white-space: nowrap;
   }
 
-  /* ---------- 项目 ---------- */
+  /* ---------- Projects ---------- */
   .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -269,13 +260,13 @@
     margin-bottom: 8px;
   }
 
-  /* ---------- 联系 ---------- */
+  /* ---------- Contact ---------- */
   .contact-list { list-style: none; margin: 0; padding: 0; font-size: 15px; }
   .contact-list li { display: flex; align-items: baseline; gap: 10px; padding: 5px 0; }
   .contact-list svg { width: 15px; height: 15px; opacity: .6; flex: 0 0 auto; transform: translateY(2px); }
   .contact-list .k { color: var(--muted); min-width: 72px; }
 
-  /* ---------- 页脚 ---------- */
+  /* ---------- Footer ---------- */
   footer {
     border-top: 1px solid var(--line);
     padding: 26px 24px 40px;
@@ -284,16 +275,14 @@
     color: var(--muted);
   }
 
-  /* ---------- 响应式 ---------- */
+  /* ---------- Responsive ---------- */
   @media (max-width: 720px) {
     .topbar-inner { padding: 0 18px; }
     .nav { gap: 14px; font-size: 13px; }
-    .brand span { display: none; }
     main { padding: 34px 18px 60px; }
     .hero { flex-direction: column; gap: 20px; align-items: center; text-align: center; }
     .avatar { width: 118px; height: 118px; }
     h1 { font-size: 27px; }
-    h1 .cn { display: block; margin: 6px 0 0; font-size: 17px; }
     .meta { display: inline-block; text-align: left; margin-top: 12px; }
     .hero-links { justify-content: center; }
     section { padding-top: 36px; }
@@ -312,7 +301,7 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand">Pengxin Yang<span>杨鹏鑫</span></div>
+    <div class="brand">Pengxin Yang</div>
     <nav class="nav">
       <a href="#about">About</a>
       <a href="#news">News</a>
@@ -326,12 +315,12 @@
 
 <main>
 
-  <!-- ===== 头部 ===== -->
+  <!-- ===== Hero ===== -->
   <div class="hero">
     <img class="avatar" src="https://github.com/1px124124.png?size=400" alt="Pengxin Yang">
 
     <div>
-      <h1>Pengxin Yang<span class="cn">杨鹏鑫</span></h1>
+      <h1>Pengxin Yang</h1>
 
       <ul class="meta">
         <li>
@@ -365,105 +354,105 @@
     </div>
   </div>
 
-  <!-- ===== 关于 ===== -->
+  <!-- ===== About ===== -->
   <section id="about">
     <h2>About</h2>
     <p class="lead">
-      我是河北大学数学与应用数学专业的学生。数学训练给了我推导与建模的习惯，而让我真正着迷的是计算机系统——一个程序从内存里的字节，到操作系统调度、网络传输，最后变成屏幕上的一行输出，这中间的每一层都值得追问「为什么是这样」。
+      I am an undergraduate student in Mathematics and Applied Mathematics at Hebei University. My mathematical training taught me to derive and to model, but what keeps me curious is computer systems: how a program travels from bytes in memory through operating-system scheduling and network transmission to a single line of output on screen, and why every layer behaves the way it does.
     </p>
     <p>
-      目前的精力主要放在计算机专业的核心课程上：数据结构、计算机组成原理、操作系统和计算机网络。同时开始系统地接触人工智能与机器学习，希望把数学工具用在真正的问题上，而不只是停留在推导。
+      At present my effort goes mainly into the core courses of computer science — data structures, computer organization, operating systems and computer networks. In parallel I am building a systematic foundation in artificial intelligence and machine learning, with the aim of using mathematical tools on real problems rather than stopping at derivations.
     </p>
   </section>
 
-  <!-- ===== 动态 ===== -->
+  <!-- ===== News ===== -->
   <section id="news">
     <h2>What's New</h2>
     <ul class="news">
       <li>
         <span class="date">2026.12</span>
-        <span>个人主页上线，开始在这里整理学习记录与代码。</span>
+        <span>Personal homepage is online; I will keep study notes and code here.</span>
       </li>
       <li>
         <span class="date">2026</span>
-        <span>准备研究生入学考试，同步补充人工智能方向的基础知识。</span>
+        <span>Preparing for the graduate entrance examination while building foundations in AI.</span>
       </li>
     </ul>
   </section>
 
-  <!-- ===== 教育 ===== -->
+  <!-- ===== Education ===== -->
   <section id="education">
     <h2>Education</h2>
     <div class="entry">
       <div>
-        <div class="title">河北大学 · 数学与应用数学</div>
+        <div class="title">Hebei University</div>
         <div class="sub">B.Sc. in Mathematics and Applied Mathematics</div>
       </div>
       <div class="period">2022.09 – 2026.06</div>
     </div>
   </section>
 
-  <!-- ===== 方向 ===== -->
+  <!-- ===== Research Interests ===== -->
   <section id="interests">
     <h2>Research Interests</h2>
     <p>
-      人工智能与机器学习。现阶段以打基础为主——线性代数、概率统计、最优化，配合动手实现，先把主流模型弄明白再谈方向。
+      Artificial intelligence and machine learning. At this stage the focus is on fundamentals — linear algebra, probability and statistics, and optimization — combined with hands-on implementation, so that mainstream models are properly understood before settling on a direction.
     </p>
   </section>
 
-  <!-- ===== 技能 ===== -->
+  <!-- ===== Skills ===== -->
   <section id="skills">
     <h2>Skills &amp; Coursework</h2>
 
     <div class="group">
-      <div class="group-label">编程语言</div>
+      <div class="group-label">Programming</div>
       <div class="chips">
         <span>C</span>
         <span>Python</span>
         <span>Markdown</span>
-        <span>Git（基础）</span>
+        <span>Git (basic)</span>
       </div>
     </div>
 
     <div class="group">
-      <div class="group-label">计算机核心课程</div>
+      <div class="group-label">Core Computer Science Courses</div>
       <div class="chips">
-        <span>数据结构</span>
-        <span>计算机组成原理</span>
-        <span>操作系统</span>
-        <span>计算机网络</span>
+        <span>Data Structures</span>
+        <span>Computer Organization</span>
+        <span>Operating Systems</span>
+        <span>Computer Networks</span>
       </div>
     </div>
 
     <div class="group">
-      <div class="group-label">数学基础</div>
+      <div class="group-label">Mathematics</div>
       <div class="chips">
-        <span>数学分析</span>
-        <span>高等代数</span>
-        <span>概率论与数理统计</span>
-        <span>数值分析</span>
+        <span>Mathematical Analysis</span>
+        <span>Advanced Algebra</span>
+        <span>Probability &amp; Statistics</span>
+        <span>Numerical Analysis</span>
       </div>
     </div>
   </section>
 
-  <!-- ===== 项目 ===== -->
+  <!-- ===== Projects ===== -->
   <section id="projects">
     <h2>Projects</h2>
     <div class="cards">
       <div class="card">
         <span class="tag">Website</span>
         <h3><a href="https://github.com/1px124124/1px124124.github.io" target="_blank" rel="noopener">Personal Homepage</a></h3>
-        <p>本站。单文件手写 HTML/CSS，托管在 GitHub Pages。</p>
+        <p>This site. Single-file HTML and CSS, hosted on GitHub Pages.</p>
       </div>
       <div class="card">
         <span class="tag">Notes</span>
         <h3><a href="https://github.com/1px124124" target="_blank" rel="noopener">Course Notes &amp; Code</a></h3>
-        <p>数据结构、操作系统实验与 C 语言练习的整理，持续更新。</p>
+        <p>Notes from data structures, operating-systems labs and C exercises, updated continuously.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===== 联系 ===== -->
+  <!-- ===== Contact ===== -->
   <section id="contact">
     <h2>Contact</h2>
     <ul class="contact-list">
