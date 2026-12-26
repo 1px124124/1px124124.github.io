@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengxin Yang · 杨鹏鑫</title>
+<meta name="description" content="Pengxin Yang (杨鹏鑫) — undergraduate in Mathematics and Applied Mathematics at Hebei University.">
+<link rel="icon" href="https://github.com/1px124124.png?size=64">
+<style>
+  :root {
+    --ink: #1c1c1e;
+    --muted: #6b6f76;
+    --line: #e6e4e0;
+    --accent: #1a5f9e;
+    --accent-soft: #eef3f9;
+    --bg: #fdfcfb;
+    --card: #ffffff;
+    --maxw: 880px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececea;
+      --muted: #9b9ea4;
+      --line: #2c2d30;
+      --accent: #6ba9de;
+      --accent-soft: #1b2632;
+      --bg: #141517;
+      --card: #1b1c1f;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* ---------- 顶部导航 ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: saturate(180%) blur(12px);
+    -webkit-backdrop-filter: saturate(180%) blur(12px);
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .topbar-inner {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .brand {
+    font-family: Georgia, "Times New Roman", "Songti SC", serif;
+    font-size: 17px;
+    letter-spacing: .01em;
+    color: var(--ink);
+  }
+  .brand span { color: var(--muted); font-size: 14px; margin-left: 8px; }
+
+  .nav { display: flex; gap: 22px; font-size: 14px; }
+  .nav a { color: var(--muted); }
+  .nav a:hover { color: var(--ink); text-decoration: none; }
+
+  /* ---------- 主体 ---------- */
+  main {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  /* ---------- 头部 ---------- */
+  .hero {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .avatar {
+    width: 156px;
+    height: 156px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex: 0 0 auto;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+  }
+
+  h1 {
+    font-family: Georgia, "Times New Roman", "Songti SC", serif;
+    font-size: 34px;
+    line-height: 1.25;
+    margin: 0 0 6px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+  }
+
+  h1 .cn {
+    font-size: 20px;
+    color: var(--muted);
+    font-weight: 400;
+    margin-left: 10px;
+    letter-spacing: .06em;
+  }
+
+  .meta {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .meta li { display: flex; align-items: baseline; gap: 9px; }
+  .meta li + li { margin-top: 2px; }
+  .meta svg { flex: 0 0 auto; width: 15px; height: 15px; opacity: .6; transform: translateY(2px); }
+
+  .hero-links { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+    padding: 6px 13px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink);
+    background: var(--card);
+    transition: border-color .16s, transform .16s;
+  }
+  .btn:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+  .btn svg { width: 15px; height: 15px; }
+
+  /* ---------- 区块 ---------- */
+  section { padding-top: 46px; }
+
+  h2 {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  section p { margin: 0 0 14px; }
+  section p:last-child { margin-bottom: 0; }
+
+  .lead { font-size: 16.5px; }
+
+  /* ---------- News ---------- */
+  .news { list-style: none; margin: 0; padding: 0; }
+
+  .news li {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 20px;
+    padding: 9px 0;
+    font-size: 15px;
+  }
+  .news li + li { border-top: 1px dashed var(--line); }
+
+  .date {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    font-size: 14px;
+    padding-top: 1px;
+  }
+
+  /* ---------- Education ---------- */
+  .entry {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 20px;
+    padding: 0 0 18px;
+  }
+  .entry:last-child { padding-bottom: 0; }
+
+  .entry .title { font-weight: 600; font-size: 16px; }
+  .entry .sub { color: var(--muted); font-size: 14.5px; }
+  .entry .period {
+    color: var(--muted);
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    padding-top: 2px;
+  }
+
+  /* ---------- 标签 ---------- */
+  .group { margin-bottom: 18px; }
+  .group:last-child { margin-bottom: 0; }
+
+  .group-label {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-bottom: 9px;
+  }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  .chips span {
+    font-size: 13.5px;
+    padding: 4px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  /* ---------- 项目 ---------- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 18px;
+    background: var(--card);
+    transition: border-color .16s, transform .16s;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+  .card h3 {
+    font-size: 15.5px;
+    margin: 0 0 6px;
+    font-weight: 600;
+  }
+  .card h3 a { color: var(--ink); }
+  .card p { font-size: 14px; color: var(--muted); margin: 0; }
+
+  .tag {
+    display: inline-block;
+    font-size: 11.5px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+
+  /* ---------- 联系 ---------- */
+  .contact-list { list-style: none; margin: 0; padding: 0; font-size: 15px; }
+  .contact-list li { display: flex; align-items: baseline; gap: 10px; padding: 5px 0; }
+  .contact-list svg { width: 15px; height: 15px; opacity: .6; flex: 0 0 auto; transform: translateY(2px); }
+  .contact-list .k { color: var(--muted); min-width: 72px; }
+
+  /* ---------- 页脚 ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 26px 24px 40px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width: 720px) {
+    .topbar-inner { padding: 0 18px; }
+    .nav { gap: 14px; font-size: 13px; }
+    .brand span { display: none; }
+    main { padding: 34px 18px 60px; }
+    .hero { flex-direction: column; gap: 20px; align-items: center; text-align: center; }
+    .avatar { width: 118px; height: 118px; }
+    h1 { font-size: 27px; }
+    h1 .cn { display: block; margin: 6px 0 0; font-size: 17px; }
+    .meta { display: inline-block; text-align: left; margin-top: 12px; }
+    .hero-links { justify-content: center; }
+    section { padding-top: 36px; }
+    .news li { grid-template-columns: 1fr; gap: 2px; }
+    .entry { grid-template-columns: 1fr; }
+    .entry .period { padding-top: 0; }
+  }
+
+  @media print {
+    .topbar, footer { display: none; }
+    body { background: #fff; color: #000; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Pengxin Yang<span>杨鹏鑫</span></div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== 头部 ===== -->
+  <div class="hero">
+    <img class="avatar" src="https://github.com/1px124124.png?size=400" alt="Pengxin Yang">
+
+    <div>
+      <h1>Pengxin Yang<span class="cn">杨鹏鑫</span></h1>
+
+      <ul class="meta">
+        <li>
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5 1 5v1.2h14V5L8 1.5Zm-4.6 5.4v5H2.2v-5h1.2Zm3.2 0v5H5.4v-5h1.2Zm3.2 0v5H8.6v-5h1.2Zm3.2 0v5h-1.2v-5h1.2ZM1 13.4v1.1h14v-1.1H1Z"/></svg>
+          Undergraduate, Mathematics and Applied Mathematics
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1 1.2 4.4v7.2L8 15l6.8-3.4V4.4L8 1Zm0 1.3 5.4 2.7L8 7.7 2.6 5 8 2.3ZM2.4 6.1l5 2.5v4.9l-5-2.5V6.1Zm6.2 7.4V8.6l5-2.5v4.9l-5 2.5Z"/></svg>
+          Hebei University
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5A4.5 4.5 0 0 0 3.5 6c0 3.4 4.5 8.5 4.5 8.5S12.5 9.4 12.5 6A4.5 4.5 0 0 0 8 1.5Zm0 6.2A1.7 1.7 0 1 1 9.7 6 1.7 1.7 0 0 1 8 7.7Z"/></svg>
+          Baoding, Hebei, China
+        </li>
+        <li>
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.5 3h13A.5.5 0 0 1 15 3.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9A.5.5 0 0 1 1.5 3Zm1 1.6v7.4h11V4.6L8 8.2 2.5 4.6Z"/></svg>
+          <a href="mailto:18681750160@163.com">18681750160@163.com</a>
+        </li>
+      </ul>
+
+      <div class="hero-links">
+        <a class="btn" href="https://github.com/1px124124" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          GitHub
+        </a>
+        <a class="btn" href="mailto:18681750160@163.com">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.5 3h13A.5.5 0 0 1 15 3.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9A.5.5 0 0 1 1.5 3Zm1 1.6v7.4h11V4.6L8 8.2 2.5 4.6Z"/></svg>
+          Email
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 关于 ===== -->
+  <section id="about">
+    <h2>About</h2>
+    <p class="lead">
+      我是河北大学数学与应用数学专业的学生。数学训练给了我推导与建模的习惯，而让我真正着迷的是计算机系统——一个程序从内存里的字节，到操作系统调度、网络传输，最后变成屏幕上的一行输出，这中间的每一层都值得追问「为什么是这样」。
+    </p>
+    <p>
+      目前的精力主要放在计算机专业的核心课程上：数据结构、计算机组成原理、操作系统和计算机网络。同时开始系统地接触人工智能与机器学习，希望把数学工具用在真正的问题上，而不只是停留在推导。
+    </p>
+  </section>
+
+  <!-- ===== 动态 ===== -->
+  <section id="news">
+    <h2>What's New</h2>
+    <ul class="news">
+      <li>
+        <span class="date">2026.12</span>
+        <span>个人主页上线，开始在这里整理学习记录与代码。</span>
+      </li>
+      <li>
+        <span class="date">2026</span>
+        <span>准备研究生入学考试，同步补充人工智能方向的基础知识。</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== 教育 ===== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <div>
+        <div class="title">河北大学 · 数学与应用数学</div>
+        <div class="sub">B.Sc. in Mathematics and Applied Mathematics</div>
+      </div>
+      <div class="period">2022.09 – 2026.06</div>
+    </div>
+  </section>
+
+  <!-- ===== 方向 ===== -->
+  <section id="interests">
+    <h2>Research Interests</h2>
+    <p>
+      人工智能与机器学习。现阶段以打基础为主——线性代数、概率统计、最优化，配合动手实现，先把主流模型弄明白再谈方向。
+    </p>
+  </section>
+
+  <!-- ===== 技能 ===== -->
+  <section id="skills">
+    <h2>Skills &amp; Coursework</h2>
+
+    <div class="group">
+      <div class="group-label">编程语言</div>
+      <div class="chips">
+        <span>C</span>
+        <span>Python</span>
+        <span>Markdown</span>
+        <span>Git（基础）</span>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-label">计算机核心课程</div>
+      <div class="chips">
+        <span>数据结构</span>
+        <span>计算机组成原理</span>
+        <span>操作系统</span>
+        <span>计算机网络</span>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-label">数学基础</div>
+      <div class="chips">
+        <span>数学分析</span>
+        <span>高等代数</span>
+        <span>概率论与数理统计</span>
+        <span>数值分析</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 项目 ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Website</span>
+        <h3><a href="https://github.com/1px124124/1px124124.github.io" target="_blank" rel="noopener">Personal Homepage</a></h3>
+        <p>本站。单文件手写 HTML/CSS，托管在 GitHub Pages。</p>
+      </div>
+      <div class="card">
+        <span class="tag">Notes</span>
+        <h3><a href="https://github.com/1px124124" target="_blank" rel="noopener">Course Notes &amp; Code</a></h3>
+        <p>数据结构、操作系统实验与 C 语言练习的整理，持续更新。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 联系 ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact-list">
+      <li>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.5 3h13A.5.5 0 0 1 15 3.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9A.5.5 0 0 1 1.5 3Zm1 1.6v7.4h11V4.6L8 8.2 2.5 4.6Z"/></svg>
+        <span class="k">Email</span>
+        <a href="mailto:18681750160@163.com">18681750160@163.com</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <span class="k">GitHub</span>
+        <a href="https://github.com/1px124124" target="_blank" rel="noopener">@1px124124</a>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Pengxin Yang · Built with plain HTML &amp; CSS, hosted on GitHub Pages
+</footer>
+
+</body>
+</html>
